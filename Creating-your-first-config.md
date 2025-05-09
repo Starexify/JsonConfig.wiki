@@ -52,3 +52,4 @@ At last you have to also add `JsonConfig` as dependency in your mod's `_polymod_
 &nbsp;
 
 [![](https://img.shields.io/badge/«Getting_Started_with_JSON_Config_|_Previous-555?style=for-the-badge)](https://github.com/Starexify/JsonConfig/wiki/Getting-Started-with-JSON-Config-API)
+[![](https://img.shields.io/badge/NEXT_|_API_Functions_and_Examples_»-blue?style=for-the-badge)](https://github.com/Starexify/JsonConfig/wiki/API-Functions-and-Examples)
