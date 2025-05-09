@@ -16,5 +16,5 @@ After you added JSON Config in your mods folder now you can
 
 &nbsp;
 
-[![](https://img.shields.io/badge/«_Previous_Page-555?style=for-the-badge)](#)
-[![](https://img.shields.io/badge/Next_Page_»-blue?style=for-the-badge)](#)
+[![](https://img.shields.io/badge/«Getting_Started_with_JSON_Config_|_Previous-555?style=for-the-badge)](https://github.com/Starexify/JsonConfig/wiki/Getting-Started-with-JSON-Config-API)
+[![](https://img.shields.io/badge/Next_|_Page_»-blue?style=for-the-badge)](#)
