@@ -5,7 +5,7 @@
 
 ## Creating a config
 
-Once you added **JSON Config API** in your mods folder now you can create a custom config, for that you need to initialize one in your own `Module`'s `new()` or `onCreate()` function like in this example:
+Once **JSON Config API** is added to your `mods` folder, you can create a custom config by initializing one in your own module's `new()` or `onCreate()` function. Here's an example:
 ```haxe
 class Testing extends ScriptedModule {
     var config:JsonConfig;
@@ -25,9 +25,9 @@ class Testing extends ScriptedModule {
 }
 ```
 
-### ⚠️ IMPORTANT: Don't set `"modID"` as the id of the config, you should always use an unique id when setting your config up !
+| ⚠️ **Important**: Don **not** use `"modID"` as your actual config ID. Always use an unique id for your config !
 
-Now you will have a file in your Funkin' `config` folder and will look something like this:
+After initializing, a config file will be created in the game's `config` folder, with contents like:
 ```json
 {
   "integer": 69,
@@ -35,17 +35,19 @@ Now you will have a file in your Funkin' `config` folder and will look something
 }
 ```
 
-Now you just need to add the mod as dependency in your mod's `_polymod_meta.json` file using:
+## Declaring the Dependency
+
+At last you have to also add `JsonConfig` as dependency in your mod's `_polymod_meta.json` file:
 ```json
 {
-<...>
+  ...
   "dependencies": {
       "JsonConfig": ">=1.0.0"
   }
 }
 ```
 
-### ⚠️ IMPORTANT: Do NOT forget to include a link to this mod in the description of your mod so people know that they need it for it to load and work correctly !
+| ⚠️ **Important**: Be sure to include a link to this mod in your mod's description so users know it's required for your mod to work properly!
 
 &nbsp;
 
