@@ -42,7 +42,7 @@ At last you have to also add `JsonConfig` as dependency in your mod's `_polymod_
 {
   ...
   "dependencies": {
-      "JsonConfig": ">=0.0.1-beta"
+      "JsonConfig": ">=0.0.1"
   }
 }
 ```
