@@ -1,7 +1,7 @@
 ## How to add it in your project
 
-1. First you need to download the latest release of the mod from the [**GitHub**](https://github.com/Starexify/JsonConfig) or [**GameBanana**]() page.
-2. Then just extract the zip and add it in your Friday Night Funkin's `mods` folder and name the folder **`JsonConfig`** if it's not named that way !
+1. Download the latest release of the mod from the [**GitHub**](https://github.com/Starexify/JsonConfig) or [**GameBanana**]().
+2. Extract the zip and place the extracted zip in your Friday Night Funkin' `mods` directory. Make sure the folder is named **`JsonConfig`** !
 
 ## Creating a config
 
@@ -44,6 +44,8 @@ Now you just need to add the mod as dependency in your mod's `_polymod_meta.json
   }
 }
 ```
+
+### ⚠️ IMPORTANT: Do NOT forget to include a link to this mod in the description of your mod so people know that they need it for it to load and work correctly !
 
 &nbsp;
 
