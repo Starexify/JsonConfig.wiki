@@ -5,5 +5,6 @@
   <ul>
     <li><a href="https://github.com/Starexify/JsonConfig/wiki/Getting-Started-with-JSON-Config-API">Getting Started with JSON Config</a></li>
     <li><a href="https://github.com/Starexify/JsonConfig/wiki/Creating-your-first-config">Creating your first config</a></li>
+    <li><a href="https://github.com/Starexify/JsonConfig/wiki/API-Functions-and-Examples">API Functions and Examples</a></li>
   </ul>
 </details>
