@@ -24,9 +24,18 @@ class Testing extends ScriptedModule {
     }
 }
 ```
-### ⚠️ IMPORTANT: Don't use `"modID"`, you have to use your own unique id when setting your config !
 
-Now you just need to add the mod to dependencies in your mods `_polymod_meta.json` file like so:
+### ⚠️ IMPORTANT: Don't set `"modID"` as the id of the config, you should always use an unique id when setting your config up !
+
+Now you will have a file in your Funkin' `config` folder and will look something like this:
+```json
+{
+  "integer": 69,
+  "string": "Funkin"
+}
+```
+
+Now you just need to add the mod as dependency in your mod's `_polymod_meta.json` file using:
 ```json
 {
 <...>
