@@ -107,4 +107,6 @@ class Testing extends ScriptedModule {
 }
 ```
 
+&nbsp;
+
 [![](https://img.shields.io/badge/«Creating_your_first_config_|_Previous-555?style=for-the-badge)](https://github.com/Starexify/JsonConfig/wiki/Creating-your-first-config)
