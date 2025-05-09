@@ -9,4 +9,5 @@ But JSON files are easier to read and edit, unlike the SOL files.
 
 &nbsp;
 
-[![](https://img.shields.io/badge/Next_Page_»-blue?style=for-the-badge)](#)
+[![](https://img.shields.io/badge/NEXT_|_Creating_your_first_config_»-blue?style=for-the-badge)](#)
+
