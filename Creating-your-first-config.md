@@ -4,9 +4,13 @@
 2. Then just extract the zip and add it in your Friday Night Funkin's `mods` folder and name the folder JsonConfig if it's not named that way !
 3. Add the mod to dependencies in the `_polymod_meta.json` file like so:
 ```json
-
+{
+<...>
+  "dependencies": {
+      "JsonConfig": ">=1.0.0"
+  }
+}
 ```
-
 
 # Creating a config
 
