@@ -1,4 +1,4 @@
-## How to add it in your project
+## How to add the JSON Config API in your project
 
 1. Download the latest release of the mod from the [**GitHub**](https://github.com/Starexify/JsonConfig/releases) or [**GameBanana**]().
 2. Extract the zip and place the extracted zip in your Friday Night Funkin' `mods` directory. Make sure the folder is named **`JsonConfig`** !
