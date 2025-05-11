@@ -17,9 +17,7 @@ class Testing extends ScriptedModule {
 
     function new() {
         super("Testing");
-    }
 
-    override function onCreate(event:ScriptEvent) {
         config = new JsonConfig("modID", configValues);
     }
 }
