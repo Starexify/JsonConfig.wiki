@@ -15,8 +15,10 @@ After [setting up the module and creating your first config](https://github.com/
 ### Basic Config Operations
 | Function | Description | Example |
 |----------|-------------|---------|
-| `saveConfig(config)` | Saves the given config values to disk and updates the default config | `saveConfig({playerName: "Boyfriend"})` |
 | `getConfig()` | Returns the entire configuration object | `var config = getConfig()` |
+| `saveConfig(config)` | Saves the given config values to disk and updates the default config | `saveConfig({playerName: "Boyfriend"})` |
+| `clearConfig()` | Completely clears the configuration by deleting the config file | `if(clearConfig()) trace("Config cleared successfully")` |
+| `resetConfig()` | Resets the current configuration to its default values | `var defaultConfig = resetConfig()` |
 
 ### Simple Values
 | Function | Description | Example |
